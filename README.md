@@ -1,5 +1,7 @@
 # Spring Boot 4, Spring 7 and Hibernate for Beginners
 
+**Updated to Spring Boot 4.2 and Java 27**
+
 [![Build Status](https://github.com/darbyluv2code/spring-boot-4-spring-7-hibernate-for-beginners/actions/workflows/build.yml/badge.svg)](https://github.com/darbyluv2code/spring-boot-4-spring-7-hibernate-for-beginners/actions/workflows/build.yml)
 
 Source code for the course: [Spring Boot 4, Spring 7 and Hibernate for Beginners](http://www.luv2code.com/spring-github)
